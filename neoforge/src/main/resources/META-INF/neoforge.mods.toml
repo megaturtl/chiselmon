@@ -1,5 +1,5 @@
 modLoader = "kotlinforforge"
-loaderVersion = "[5.3,)"
+loaderVersion = "[5.9,)"
 issueTrackerURL = "https://github.com/megaturtl/chiselmon/issues"
 license = "MIT"
 
@@ -24,7 +24,7 @@ versionRange = "[21,)"
 [[dependencies.chiselmon]]
 modId = "turtlshell"
 mandatory = true
-versionRange = "[1.0.0,)"
+versionRange = "[1.0.1,)"
 
 [[dependencies.chiselmon]]
 modId = "cobblemon"

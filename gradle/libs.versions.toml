@@ -13,7 +13,7 @@ loom = "1.13-SNAPSHOT"
 architectury-plugin = "3.4-SNAPSHOT"
 
 # Common
-turtlshell-version = "1.0.1+1.21.1-SNAPSHOT"
+turtlshell-version = "1.0.2+1.21.1-SNAPSHOT"
 jade-common = "15.10.2+fabric"
 devauth-common = "1.2.2"
 
